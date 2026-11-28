@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Remove image backgrounds in your browser. Free, unlimited and private: your photo never leaves your device." />
+  <meta name="theme-color" content="#0f172a" />
+  <meta property="og:title" content="BGgone — Free, private background remover" />
+  <meta property="og:description" content="AI background removal that runs 100% in your browser." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>BGgone — Free, private background remover</title>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+   {"@type":"WebApplication","name":"BGgone","applicationCategory":"MultimediaApplication","operatingSystem":"Any (modern browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free AI background remover that runs entirely in your browser."},
+   {"@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Is BGgone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There are no limits, watermarks or accounts, because the AI runs on your own device."}},
+    {"@type":"Question","name":"Are my photos uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Images are processed locally in your browser and never sent to a server."}},
+    {"@type":"Question","name":"Why is the first run slower?","acceptedAnswer":{"@type":"Answer","text":"The AI model (about 40 MB) downloads once and is then cached, so later runs are fast and work offline."}},
+    {"@type":"Question","name":"What image sizes work?","acceptedAnswer":{"@type":"Answer","text":"PNG, JPG and WebP of any size. Very large photos are downscaled for the AI step and the result is restored to full resolution."}}]}]}
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>BGgone is a free, private background remover. It needs JavaScript to run the AI model in your browser.</noscript>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
