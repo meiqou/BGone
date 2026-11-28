@@ -119,11 +119,12 @@ export default function App() {
           <Studio s={s} update={update} onDownload={download} onReset={handleReset} canDownload={!!result && !busy && view !== "refine"} secs={secs} src={src} />
         </main>
       )}
-      <footer className="mt-16 pt-6 border-t border-slate-700 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-3">
+<footer className="mt-16 pt-6 border-t border-slate-700 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-3">
         <span>BGgone runs entirely in your browser. No uploads, no accounts.</span>
         <nav className="flex items-center gap-4" aria-label="Footer">
           <Link to="/about" go={go} className="hover:text-lime-300">About</Link>
-          <Link to="/terms" go={go} className="hover:text-lime-300">Terms &amp; Privacy</Link>
+          <Link to="/terms" go={go} className="hover:text-lime-300">Terms & Privacy</Link>
+          <a href="https://github.com/meiqou/BGone" target="_blank" rel="noopener noreferrer" className="hover:text-lime-300">Source code</a>
           <Coffee className="!px-3 !py-1.5 text-xs" />
         </nav>
       </footer>

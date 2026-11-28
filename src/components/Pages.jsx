@@ -18,6 +18,9 @@ export function About({ go }) {
       <P>Most background removers send your images to a server, cap the free tier and charge for full resolution. Modern browsers can run the same kind of model locally, so this tool does not need servers, and it does not need to charge you.</P>
       <H>How it works</H>
       <P>The cutout comes from the open-source <a className="text-lime-300 underline" href="https://github.com/imgly/background-removal-js" target="_blank" rel="noopener noreferrer">@imgly/background-removal</a> library, running on WebGPU when your browser supports it and WebAssembly otherwise. The model downloads once (about 40 MB), is cached, and then works offline.</P>
+      <H>License</H>
+      <P>{CONFIG.name} is licensed under the <a className="text-lime-300 underline" href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License v3.0 (AGPL-3.0)</a>. You are free to use, study, modify, and distribute the software. If you run a modified version on a server accessible to others, you must offer them access to the corresponding source code. See the <a className="text-lime-300 underline" href="https://github.com/meiqou/BGone" target="_blank" rel="noopener noreferrer">GitHub repository</a> for the full license text and source code.</P>
+      <P>Third-party dependencies retain their original licenses, including <a className="text-lime-300 underline" href="https://github.com/imgly/background-removal-js" target="_blank" rel="noopener noreferrer">@imgly/background-removal</a> (MIT).</P>
       <H>Keep it free</H>
       <P>{CONFIG.name} is an independent project. If it saved you time, a coffee helps cover hosting and keeps new features coming.</P>
       <Coffee />
@@ -31,7 +34,7 @@ export function Terms({ go }) {
   return (
     <article className="fade max-w-2xl mx-auto py-6">
       <Back go={go} />
-      <h1 className="text-4xl font-extrabold mt-4 mb-1">Terms of Service &amp; Privacy</h1>
+      <h1 className="text-4xl font-extrabold mt-4 mb-1">Terms of Service & Privacy</h1>
       <p className="text-sm text-slate-400 mb-4">Last updated: {CONFIG.updated}</p>
       <H>1. Acceptance</H>
       <P>By using {CONFIG.name} you agree to these terms. If you do not agree, please do not use the service.</P>
@@ -46,8 +49,16 @@ export function Terms({ go }) {
       <P>The service is provided "as is" and "as available", with no warranties of any kind. AI results can be imperfect, and we do not guarantee accuracy, availability or fitness for a particular purpose. Keep copies of your original files.</P>
       <H>6. Limitation of liability</H>
       <P>To the fullest extent permitted by law, we are not liable for any indirect, incidental or consequential damages, or for loss of data, arising from your use of the service.</P>
-      <H>7. Third-party software and services</H>
-      <P>{CONFIG.name} uses third-party open-source software and services, which are governed by their own licenses and terms. Voluntary donations are not purchases and carry no refund or service entitlement.</P>
+      <H>7. Third-party software and licenses</H>
+      <P>{CONFIG.name} uses third-party open-source software, each governed by its own license:</P>
+      <ul className="list-disc list-inside text-slate-300 mb-3 space-y-1">
+        <li>This application: GNU AGPL-3.0</li>
+        <li><a className="text-lime-300 underline" href="https://github.com/imgly/background-removal-js" target="_blank" rel="noopener noreferrer">@imgly/background-removal</a>: MIT</li>
+        <li>React, React DOM: MIT</li>
+        <li>Vite, Tailwind CSS, PostCSS, Autoprefixer: MIT</li>
+        <li>ONNX Runtime Web: MIT</li>
+      </ul>
+      <P>Voluntary donations are not purchases and carry no refund or service entitlement.</P>
       <H>8. Changes</H>
       <P>We may update these terms from time to time. Continued use after changes means you accept the updated terms.</P>
       <H>9. Contact</H>
